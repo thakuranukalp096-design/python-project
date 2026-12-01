@@ -1,0 +1,1 @@
+init_log_file

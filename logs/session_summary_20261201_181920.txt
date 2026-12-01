@@ -1,0 +1,11 @@
+=== EXAM SESSION SUMMARY ===
+Date/Time      : 2026-12-01 18:20:18
+Duration       : 55 seconds
+Frames checked : 1563
+Warnings:
+  EYES_CLOSED   : 1
+  LOOKING_DOWN  : 0
+  LOOKING_AWAY  : 0
+  NO_FACE       : 3
+  TOTAL         : 4
+Note: warnings are indicators for human review, not proof of cheating.
